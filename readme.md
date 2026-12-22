@@ -17,7 +17,7 @@ defineConfig({
   ...
 
   plugins: [
-    deskTool({
+    structureTool({
       defaultDocumentNode: (S, context) => {
         const getClient = context.getClient.bind(context)
 
