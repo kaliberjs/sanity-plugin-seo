@@ -1,1 +1,1 @@
-export * from './src/sanityPluginSeo'
+export * from './src/sanityPluginSeo.js'

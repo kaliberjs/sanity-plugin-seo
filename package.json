@@ -7,6 +7,10 @@
     "seo"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaliberjs/sanity-plugin-seo.git"
+  },
   "main": "./index.js",
   "type": "module",
   "files": [
@@ -16,6 +20,9 @@
     "package.json",
     "readme.md"
   ],
+  "engines": {
+    "node": ">=22.12"
+  },
   "publishConfig": {
     "access": "public"
   },
@@ -30,9 +37,9 @@
   },
   "peerDependencies": {
     "classnames": "^2.0.0",
-    "react": "^18.0.0",
+    "react": "^19.2.2",
     "react-icons": "^5.5.0",
-    "sanity": "^4.0.0"
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "devDependencies": {
     "@kaliber/eslint-plugin": "^1.0.0",

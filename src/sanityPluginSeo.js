@@ -1,8 +1,8 @@
 import { definePlugin } from 'sanity'
-import { schema, defaultShareImageField } from './schema'
+import { schema, defaultShareImageField } from './schema.js'
 
-export { SeoAnalysis } from './components/SeoAnalysis'
-export { typeHasSeo } from './typeHasSeo'
+export { SeoAnalysis } from './components/SeoAnalysis.js'
+export { typeHasSeo } from './typeHasSeo.js'
 export { defaultShareImageField }
 
 /** @import { FieldDefinition } from 'sanity' */

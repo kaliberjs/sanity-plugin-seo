@@ -1,4 +1,4 @@
-import { Truncate } from './Truncate'
+import { Truncate } from './Truncate.js'
 
 const styles = /** @type const */ ({
   root: {

@@ -1,12 +1,12 @@
 import React from 'react'
 import { useSchema } from 'sanity'
 import { Paper, SeoAssessor, ContentAssessor, interpreters, string, helpers } from 'yoastseo'
-import CornerstoneSeoAssessor from 'yoastseo/src/cornerstone/seoAssessor'
-import CornerstoneContentAssessor from 'yoastseo/src/cornerstone/contentAssessor'
-import { SerpPreview } from './serp-preview/SerpPreview'
-import { RatingError, RatingFeedback, RatingBad, RatingOk, RatingGood, RatingUnknown } from './Rating'
+import CornerstoneSeoAssessor from 'yoastseo/src/cornerstone/seoAssessor.js'
+import CornerstoneContentAssessor from 'yoastseo/src/cornerstone/contentAssessor.js'
+import { SerpPreview } from './serp-preview/SerpPreview.js'
+import { RatingError, RatingFeedback, RatingBad, RatingOk, RatingGood, RatingUnknown } from './Rating.js'
 import styles from './SeoAnalysis.css'
-import { i18n } from './i18n'
+import { i18n } from './i18n.js'
 /** @import { SanityDocument } from 'sanity' */
 /** @import { Options, SeoDocumentSchemaType } from '../types.ts' */
 /** @import { ReactNode } from 'react' */
